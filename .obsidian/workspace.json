@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "aaf6cc115d61a8a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "cfafed61ab416246",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc19b23b3f10b7fc",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "69946b3c3155bd41",
+    "type": "split",
+    "children": [
+      {
+        "id": "7dc00be26e6a014f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20d52396f321065a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e8d50460164fcc99",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "8bbaa222355a0539",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 505.0714111328125
+  },
+  "right": {
+    "id": "1fff02ba8482bb89",
+    "type": "split",
+    "children": [
+      {
+        "id": "68b02e5ac4d1b313",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7209a0d2d65f1a72",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "7f1526f6d7c929c4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "2e073c7b742bf8d8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "254034c74732b189",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "01698cef8a417b87",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "20d52396f321065a",
+  "lastOpenFiles": [
+    "Python3周实战/testing.py",
+    "Python3周实战/Day1.py",
+    "Python3周实战/Day1_reference.py",
+    "Python40天实战/exercises/36-40.md",
+    "Python40天实战/exercises/22-28.md",
+    "Python40天实战/exercises/29-35.md",
+    "Python40天实战/exercises/15-21.md",
+    "Python40天实战/exercises/08-14.md",
+    "Python40天实战/exercises/01-07.md",
+    "Python40天实战/practice/Day1.py",
+    "Python40天实战/practice/testing.py",
+    "Python40天实战/practice/Day1_reference.py",
+    "Python40天实战/README.md",
+    "Python40天实战/exercises",
+    "Python40天实战/practice",
+    "Python40天实战",
+    "Python3周实战/Python学习笔记.md",
+    "Python3周实战",
+    "Python40天实战/progress.md",
+    "开源课程/更新日志.md",
+    "开源课程",
+    "开源课程/Python学习资源汇总.md",
+    "开源课程/README.md"
+  ]
+}
